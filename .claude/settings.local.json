@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export TEMP=\"$USERPROFILE/AppData/Local/Temp\")",
+      "Bash(export TMP=\"$USERPROFILE/AppData/Local/Temp\")",
+      "Bash(export PATH=\"/d/mingw64/bin:$PATH\")",
+      "Bash(ninja -C:*)"
+    ]
+  }
+}

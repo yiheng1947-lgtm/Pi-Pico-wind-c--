@@ -1,0 +1,45 @@
+# ninja log v6
+16	383	7997856107872585	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-mkdir	230b20712d3df15
+16	383	7997856107872585	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-mkdir	230b20712d3df15
+385	717	7997856111199060	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-download	3e010d173864095a
+385	717	7997856111199060	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-download	3e010d173864095a
+34	815	7997856104531623	errors/CMakeFiles/errors.dir/errors.cpp.obj	a8add5a12d3868d7
+718	1056	7997856114578222	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-update	529c327cfa5bbc10
+718	1056	7997856114578222	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-update	529c327cfa5bbc10
+1056	1389	7997856117946439	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-patch	90e1807952d13990
+1056	1389	7997856117946439	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-patch	90e1807952d13990
+819	2690	7997856112377806	errors/liberrors.a	43297edc8f8f0517
+69	2823	7997856104887025	elf2uf2/CMakeFiles/elf2uf2.dir/elf2uf2.cpp.obj	362662aacbfff768
+51	5049	7997856104701784	elf/CMakeFiles/elf.dir/elf_file.cpp.obj	b839c33f489859e3
+5050	5233	7997856154695320	elf/libelf.a	16a003e3baad2096
+1389	5337	7997856157481845	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-configure	a004de07b0466591
+1389	5337	7997856157481845	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-configure	a004de07b0466591
+5233	5432	7997856156518918	elf2uf2/libelf2uf2.a	cc55d501f94a755b
+5337	5477	7997856157570097	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	2e9b203a5b6c19d6
+5337	5477	7997856157570097	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	2e9b203a5b6c19d6
+5478	5582	7997856158964426	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	6054a63cfcda2313
+5478	5582	7997856158964426	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	6054a63cfcda2313
+89	5679	7997856105079404	bintool/CMakeFiles/bintool.dir/bintool.cpp.obj	49c9b820f9c17b75
+5679	5847	7997856160984115	bintool/libbintool.a	913c8eb32690a7a1
+5582	5850	7997856162637981	CMakeFiles/enc_bootloader-complete	e16a831feba67c50
+5582	5850	7997856162637981	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	e16a831feba67c50
+5582	5850	7997856162637981	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/CMakeFiles/enc_bootloader-complete	e16a831feba67c50
+5582	5850	7997856162637981	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	e16a831feba67c50
+5851	6089	7997856164996017	enc_bootloader_elf.h	7d3e84ea0bdac391
+5851	6089	7997856164996017	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader_elf.h	7d3e84ea0bdac391
+6089	6825	7997856165081245	CMakeFiles/picotool.dir/data_locs.cpp.obj	ae39c5e6b4c93063
+6138	7632	7997856165567112	CMakeFiles/picotool.dir/lib/whereami/whereami.c.obj	853049e726b8033e
+6101	7718	7997856165201285	CMakeFiles/picotool.dir/get_enc_bootloader.cpp.obj	7c3f7fd58b19bcdb
+6112	8160	7997856165311253	CMakeFiles/picotool.dir/no_otp.cpp.obj	edc8e17b33181a8
+6151	8432	7997856165707098	CMakeFiles/picotool.dir/lib/whereami/whereami++.cpp.obj	9b32e246d0fc0e8
+6123	23467	7997856165421386	CMakeFiles/picotool.dir/main.cpp.obj	be0919b5b7b07580
+23468	23734	7997856338861812	picotool.exe	c13e9790cdaf2522
+20	152	7997856343206673	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	2e9b203a5b6c19d6
+20	152	7997856343206673	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build	2e9b203a5b6c19d6
+152	242	7997856344530315	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	6054a63cfcda2313
+152	242	7997856344530315	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install	6054a63cfcda2313
+242	475	7997856347686782	CMakeFiles/enc_bootloader-complete	e16a831feba67c50
+242	475	7997856347686782	enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	e16a831feba67c50
+242	475	7997856347686782	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/CMakeFiles/enc_bootloader-complete	e16a831feba67c50
+242	475	7997856347686782	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-done	e16a831feba67c50
+476	618	7997856347766805	CMakeFiles/install.util	5f1372bc8b3a9198

@@ -1,0 +1,261 @@
+# ninja log v6
+60	98	7998223908889678	pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h	1d1ffbadfe0bda97
+60	98	7998223908889678	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.pio.h	1d1ffbadfe0bda97
+41	148	7998223908367731	pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default.dir/compile_time_choice.S.obj	487b3059866941d6
+149	321	7998223911110722	pico-sdk/src/rp2040/boot_stage2/bs2_default.elf	32daa21e6ff1a728
+149	321	7998223911110722	pico-sdk/src/rp2040/boot_stage2/bs2_default.dis	32daa21e6ff1a728
+149	321	7998223911110722	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.dis	32daa21e6ff1a728
+322	358	7998223911484983	pico-sdk/src/rp2040/boot_stage2/bs2_default.bin	8745b4a14429476a
+322	358	7998223911484983	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin	8745b4a14429476a
+358	601	7998223913833830	pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S	16fd4db181ed927f
+358	601	7998223913833830	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/pico-sdk/src/rp2040/boot_stage2/bs2_default_padded_checksummed.S	16fd4db181ed927f
+911	1513	7998223917052605	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2040/pico_platform/platform.c.obj	123f07e883973c13
+938	1555	7998223917340059	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_platform_common/common.c.obj	67724a832e4d3cd
+618	1654	7998223914134242	CMakeFiles/omron_meter.dir/src/sys/sys_data.cpp.obj	dd0c458c1d08f036
+1042	1686	7998223918375247	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_sync/sync.c.obj	d2b5a5876409a624
+698	1720	7998223914927969	CMakeFiles/omron_meter.dir/src/sensors/sensors.cpp.obj	5bf4c1e23af51ed3
+1008	1753	7998223918039567	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/hardware_claim/claim.c.obj	59dc410e0b78ccaf
+635	1791	7998223914297093	CMakeFiles/omron_meter.dir/src/config/config.cpp.obj	2d19a1f9bfa64cb1
+858	1826	7998223916531239	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.obj	b145f1ff4018175
+657	1862	7998223914530200	CMakeFiles/omron_meter.dir/src/drivers/st7789.cpp.obj	4d2553e1e8b01674
+742	1899	7998223915376825	CMakeFiles/omron_meter.dir/src/wind/wind_adc.cpp.obj	ccfa0b443f699ff3
+972	1944	7998223917675191	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.obj	b87a0a3e58bbddba
+884	1982	7998223916791352	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.obj	71b6e7f01fd1d71a
+1655	2105	7998223924504251	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.obj	468e781b4256584
+1514	2145	7998223923087771	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.obj	f02da5c6ef96817c
+601	2363	7998223913953843	CMakeFiles/omron_meter.dir/src/main.cpp.obj	11b34379f7de7dc9
+1686	2497	7998223924814687	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_sync/sem.c.obj	13f376b37f5b4527
+1720	2531	7998223925156708	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_sync/lock_core.c.obj	584560e8610b6535
+771	2570	7998223915661551	CMakeFiles/omron_meter.dir/src/hmi/hmi.cpp.obj	b6c4e12f1dc9078d
+1791	2601	7998223925867204	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_sync/critical_section.c.obj	6a97d759981f0e58
+1556	2646	7998223923506287	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_irq/irq.c.obj	67b9f3c6ce4fdeb2
+678	2682	7998223914727176	CMakeFiles/omron_meter.dir/src/drivers/adc_temp.cpp.obj	25985816af8282a9
+1862	2718	7998223926573333	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_time/timeout_helper.c.obj	69d4b7250d367a1c
+1753	2751	7998223925481901	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_sync/mutex.c.obj	78bedffb9ba3101d
+718	2801	7998223915124931	CMakeFiles/omron_meter.dir/src/omron/omron.cpp.obj	6ce89c8376768bcd
+803	2836	7998223915983298	CMakeFiles/omron_meter.dir/src/key/key.cpp.obj	66b7dca3d8babce5
+2146	2976	7998223929406475	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_uart/uart.c.obj	5d5e37d1197ce15e
+1944	3009	7998223927391865	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_util/datetime.c.obj	a88c27800fe667bf
+1899	3041	7998223926948591	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_timer/timer.c.obj	fb13b0319498782c
+2105	3076	7998223929002442	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_util/queue.c.obj	362b95e212eb3de3
+1983	3119	7998223927778733	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_util/pheap.c.obj	a8bc96a04443b041
+2498	3161	7998223932924094	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_pll/pll.c.obj	7747da3d17e3e03f
+2531	3194	7998223933264201	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.obj	829e35c6bb655100
+831	3238	7998223916258606	CMakeFiles/omron_meter.dir/src/network/socket_client.cpp.obj	d6e3c500b0b3519
+2601	3278	7998223933963745	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.obj	5514d3d52e654608
+2836	3320	7998223936312262	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_divider/divider.S.obj	3f95769325843506
+2682	3352	7998223934769978	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.obj	a21626ac93bd9f2b
+2718	3387	7998223935140047	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.obj	19052201b7dd456f
+2570	3425	7998223933653779	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.obj	ab8b6452fda6143d
+2801	3462	7998223935962177	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.obj	76b621f0564ea788
+2646	3509	7998223934419633	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.obj	6acad9122edf5fa3
+1826	3549	7998223926220491	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/common/pico_time/time.c.obj	3de3cf1dcf367dae
+2751	3588	7998223935473741	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_flash/flash.c.obj	a668ff8cf96f9c11
+3120	3627	7998223939149618	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.obj	35f4d96a3399dc1b
+2364	3660	7998223931592553	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.obj	b6ce6088b99b329d
+3162	3697	7998223939570950	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.obj	3579383aa4d965ec
+2976	3741	7998223937717526	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_runtime/runtime.c.obj	d110dfa99a0ec6d0
+3195	3785	7998223939899840	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.obj	d2a57ceae2d50f1
+3320	3825	7998223941150324	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.obj	c5cb04dc6ce2285c
+3077	3864	7998223938724254	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.obj	4b66389a8b08a55f
+3352	3904	7998223941470378	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.obj	7a6474662164b7c9
+3009	3940	7998223938036453	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.obj	1a767ebc78401ea4
+3387	3985	7998223941817539	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.obj	43be5c4b7067b2e7
+3041	4028	7998223938362560	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.obj	7e2c677973685ccb
+3509	4072	7998223943046336	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.obj	c8761efd8bc29a22
+3589	4118	7998223943836925	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.obj	71ef29778f9a62ce
+3239	4167	7998223940339961	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.obj	f8edffaba2dd84b
+3786	4264	7998223945813435	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_crt0/crt0.S.obj	5276d509cbdc1050
+3425	4299	7998223942200961	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.obj	3c6bfcbc1c6da8d6
+3697	4332	7998223944919685	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.obj	c5ca2184e50ad200
+3549	4376	7998223943486399	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_malloc/malloc.c.obj	d63b7daef5eca5cb
+3660	4527	7998223944559128	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.obj	5351a23722583611
+3627	4645	7998223944220142	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_atomic/atomic.c.obj	d5fb91f052a05f35
+4118	4822	7998223949131327	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.obj	9c94ca7d252240a1
+3463	4859	7998223942573936	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_float/float_math.c.obj	4a5b9aa69ffdb9af
+4028	4896	7998223948230164	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.obj	cd3c8c8328d1c0f1
+3279	4950	7998223940745152	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_double/double_math.c.obj	8076921ad1d60d00
+3825	4987	7998223946208056	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.obj	1025902bfb87a272
+3904	5023	7998223947001703	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_stdio_usb/reset_interface.c.obj	254013aeb635c1ae
+3985	5067	7998223947800358	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb_descriptors.c.obj	4ec53649c55869cf
+4376	5108	7998223951711707	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.obj	d81d46f268cd45e5
+4072	5153	7998223948676290	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_flash/flash.c.obj	f9cbe6098dd9b23d
+3940	5191	7998223947361798	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_stdio_usb/stdio_usb.c.obj	8b6aa67fc99906a2
+3864	5231	7998223946588341	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_stdio/stdio.c.obj	e4947bd0fc63191c
+4645	5409	7998223954404270	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.obj	4cba25c595eb6082
+4332	5458	7998223951274967	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/device/usbd_control.c.obj	d72b14c080386125
+4822	5506	7998223956173216	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.obj	68881d28ab97e084
+4264	5543	7998223950591646	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.obj	7428c5dc7f9b5d
+3742	5584	7998223945365208	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_printf/printf.c.obj	498a9263dac52d83
+4167	5623	7998223949624086	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.obj	fa0f41af13385855
+4988	5660	7998223957835022	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.obj	f4bdfb5ec72df3d2
+4859	5695	7998223956552527	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.obj	5254cc59d76f163e
+4896	5736	7998223956914129	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.obj	fd14875b7bdbdd5a
+4950	5782	7998223957454179	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.obj	693b2c5727c945d2
+5024	5820	7998223958195182	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.obj	9b9912c1e3ca934b
+5067	5865	7998223958629960	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.obj	aef88a405ae1e9c2
+5153	5908	7998223959487382	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/video/video_device.c.obj	15b37c8fb2a9b763
+4527	5946	7998223953226831	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.obj	c1250a9186189d54
+4299	5989	7998223950945704	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/device/usbd.c.obj	a2ce1e266c1bc6e2
+5409	6081	7998223962050593	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.obj	8f67903e5fb8d7e4
+5108	6254	7998223959031972	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.obj	e7d8d4047e320dcc
+5507	6285	7998223963017694	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_adc/adc.c.obj	ecbb81bd13e45423
+5624	6448	7998223964195383	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_async_context/async_context_base.c.obj	209df0863177f861
+5192	6507	7998223959867289	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/tusb.c.obj	14823143c8224e65
+5458	6542	7998223962537269	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_spi/spi.c.obj	6ed69ead0466ef5a
+5544	6577	7998223963387704	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_multicore/multicore.c.obj	9fdc058e9e0ded08
+5661	6618	7998223964557355	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_rand/rand.c.obj	b2fd64d10692ff50
+5232	6655	7998223960272093	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.obj	90867c3e8279ec15
+5584	6960	7998223963799959	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_lwip/lwip_nosys.c.obj	95922e9f92b94225
+5736	7142	7998223965320246	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/def.c.obj	1224f12d7b479b54
+5695	7351	7998223964903514	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/init.c.obj	1a1392039394590f
+5821	7420	7998223966154528	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/inet_chksum.c.obj	84cdb5be9a5547f2
+5865	7480	7998223966599830	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ip.c.obj	e1a32f87c3031b3b
+5909	7530	7998223967034767	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/mem.c.obj	ca694c807963f2c8
+6507	7811	7998223973020477	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/altcp.c.obj	593db1ad4bd16a6e
+6448	7843	7998223972438964	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/sys.c.obj	fcbc6b594c5cc4ae
+6578	7880	7998223973734086	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/altcp_tcp.c.obj	c47065150d6d95e0
+6542	7923	7998223973376163	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/altcp_alloc.c.obj	ec96144c6a3cfff5
+6286	7961	7998223970804751	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/stats.c.obj	ce91486c713cc651
+5946	8000	7998223967412189	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/memp.c.obj	d4956c6b2d69c031
+5783	8050	7998223965780119	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/dns.c.obj	613338370e673063
+6255	8089	7998223970501189	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/raw.c.obj	18eb64e0b8fb20f8
+5989	8131	7998223967842813	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/netif.c.obj	9890a272bbe675e8
+6081	8507	7998223968770080	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/pbuf.c.obj	8c78d469ec1852bb
+7420	8720	7998223982159026	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/autoip.c.obj	629213fcb3e04c32
+7844	9038	7998223986389944	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/igmp.c.obj	8b53dcb6626d6cea
+6656	9094	7998223974507609	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/tcp_in.c.obj	a8e5379e9f5f8326
+7143	9143	7998223979377982	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/timeouts.c.obj	a9179e25bc07bf06
+8000	9221	7998223987958614	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/acd.c.obj	aafcae0831bd149e
+6618	9279	7998223974137549	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/tcp.c.obj	e4f57414f0ac986d
+8050	9315	7998223988455034	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/dhcp6.c.obj	f2bbc86ec9f5aad
+7351	9358	7998223981456870	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/udp.c.obj	7f00e51bd41e4b99
+8090	9394	7998223988855648	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/ethip6.c.obj	dfcd759e22e27c44
+6960	9430	7998223977550543	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/tcp_out.c.obj	d3ad31c00d97d600
+8132	9479	7998223989269950	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/icmp6.c.obj	515f3517ab8d6d44
+7961	9616	7998223987559430	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/ip4_addr.c.obj	107b8d2d9bb0a86c
+7811	9651	7998223986070443	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/icmp.c.obj	4d9acb343b004ffc
+7531	9685	7998223983256599	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/etharp.c.obj	d83d6b54428ccd51
+7881	9726	7998223986766024	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/ip4_frag.c.obj	c27aba127fed8f13
+8507	9767	7998223993021161	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/inet6.c.obj	48dcea41ca071eb0
+7924	9815	7998223987184212	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/ip4.c.obj	dc51d49e04f97e7d
+8720	9876	7998223995156525	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/ip6.c.obj	e3ff190561db75a
+7480	9988	7998223982754247	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv4/dhcp.c.obj	a7b4208a875a74cb
+9038	10243	7998223998335513	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/ip6_addr.c.obj	1e8d5640f1f23e10
+9144	10277	7998223999391681	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/mld6.c.obj	7e8d1998bd709130
+9221	10368	7998224000161870	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/nd6.c.obj	7cb2f8f837269c10
+9279	10452	7998224000747906	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/api_lib.c.obj	3f56aaec5c40a09e
+9094	10561	7998223998893077	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/core/ipv6/ip6_frag.c.obj	569e57bd9a11cb63
+9395	10596	7998224001895215	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/if_api.c.obj	68c7ba7a982e5df6
+9315	10635	7998224001100746	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/api_msg.c.obj	593ef13d77ea1d97
+9479	10684	7998224002744734	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/netdb.c.obj	a5f1994838ee217c
+9431	10728	7998224002255221	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/netbuf.c.obj	6ce6560b733fd2e2
+9359	10773	7998224001537946	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/err.c.obj	5a5a44628000e81b
+9616	10820	7998224004114299	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/netifapi.c.obj	fa14684f036595bf
+9651	10868	7998224004459567	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/sockets.c.obj	15ea3dc60b4b2dba
+9686	10900	7998224004804873	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/api/tcpip.c.obj	87efd232c36534
+9989	11176	7998224007838831	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/lowpan6_common.c.obj	96fb439c63a3808d
+9815	11214	7998224006105744	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/bridgeif_fdb.c.obj	8219be236802a17e
+9767	11368	7998224005625460	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/bridgeif.c.obj	ad49f6ba878b244a
+9876	11417	7998224006715150	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/slipif.c.obj	aa6be694b4f74470
+10277	11452	7998224010722915	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/lowpan6_ble.c.obj	ecf0cc35c3d26a1
+9727	11495	7998224005216749	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ethernet.c.obj	beb6dd96f2b20140
+10243	11533	7998224010386951	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/lowpan6.c.obj	5e6b1a269df72feb
+10369	11624	7998224011636681	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/zepif.c.obj	288192a3b8a1ebe3
+10452	11693	7998224012476636	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/auth.c.obj	4bc1f7a19cf9af5a
+10562	11792	7998224013577456	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/ccp.c.obj	f1c410a0509c3767
+10596	11856	7998224013913735	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/chap-md5.c.obj	e358923f48cd250e
+10685	11894	7998224014805702	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/chap-new.c.obj	817616cdcb7afc69
+10728	11949	7998224015236645	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/demand.c.obj	6693c9434b5e097a
+10635	11998	7998224014295320	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/chap_ms.c.obj	1b4d7d77289eabf2
+10820	12048	7998224016161106	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/ecp.c.obj	fe24096312fdbb96
+10773	12104	7998224015679989	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/eap.c.obj	267e914e05b0afb0
+10869	12168	7998224016635504	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/eui64.c.obj	50024546e1091c5d
+10900	12248	7998224016958889	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/fsm.c.obj	b2e15578541e9f10
+11216	12438	7998224020120227	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/ipv6cp.c.obj	fc42b90e9cf97c1e
+11177	12528	7998224019715253	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/ipcp.c.obj	fc684e1b7c56747d
+11369	12645	7998224021643434	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/lcp.c.obj	1ebdb8ce39d805d2
+11452	12743	7998224022474964	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/mppe.c.obj	3e743307f72e80c7
+11534	12790	7998224023291285	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/ppp.c.obj	985123301def030f
+11417	12851	7998224022116734	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/magic.c.obj	4716fd7edfed360b
+11495	12885	7998224022901268	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/multilink.c.obj	ac8ecbcb34b2be00
+11693	12969	7998224024887048	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/pppcrypt.c.obj	e116d39ebf7b29c7
+11625	13009	7998224024195420	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/pppapi.c.obj	b197fd6990ded5ce
+11857	13065	7998224026514176	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/pppol2tp.c.obj	4d39b756759f3636
+11894	13124	7998224026896048	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/pppos.c.obj	87bd08fc160c3e14
+11793	13165	7998224025879018	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/pppoe.c.obj	d40cc3eb245e17ed
+11950	13206	7998224027452821	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/upap.c.obj	77312487cf67e522
+12743	13256	7998224035383242	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.obj	a36920b81ab6edb
+11998	13297	7998224027933703	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/utils.c.obj	dd5071d581f6bd9a
+12851	13346	7998224036459302	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_freertos.c.obj	985f97aee3e14034
+12105	13405	7998224028993226	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/polarssl/arc4.c.obj	89956ac380c0051f
+12048	13448	7998224028437076	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/vj.c.obj	fc33efa26b1fb1
+12168	13485	7998224029642280	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/polarssl/des.c.obj	48b7fc02c7f9e504
+12249	13556	7998224030444405	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md4.c.obj	62525f7085c988a1
+12439	13642	7998224032337007	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/polarssl/md5.c.obj	4ec53adcdfc434c2
+13485	13697	7998224042806075	pico-sdk/src/rp2040/boot_stage2/CMakeFiles/bs2_default_library.dir/bs2_default_padded_checksummed.S.obj	1363f4e2bbb76b1c
+12528	13701	7998224033234886	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/lwip/src/netif/ppp/polarssl/sha1.c.obj	fcb86aec15d5d90b
+13009	13901	7998224038046713	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/cyw43-driver/src/cyw43_stats.c.obj	1f7cdffc3b54c9c7
+13347	14029	7998224041425057	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_exception/exception.c.obj	fcff93dfca778530
+13298	14137	7998224040931853	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_dma/dma.c.obj	f1df7d97d1949d9
+13165	14265	7998224039612449	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus.c.obj	5d854a99a00409d2
+13207	14352	7998224040013586	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/cybt_shared_bus_driver.c.obj	ef1307d0fde8ee0
+13256	14389	7998224040508601	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/hardware_pio/pio.c.obj	b58df66f5dcfe1d0
+13449	14396	7998224042436004	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_async_context/async_context_threadsafe_background.c.obj	db8c77cd8c2be079
+12791	14397	7998224035859510	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_threadsafe_background.c.obj	fcd2840c22f1a091
+12646	14474	7998224034411341	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch.c.obj	52bec91eb5e9c5dd
+13065	14521	7998224038604688	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/cyw43-driver/src/cyw43_lwip.c.obj	67a602c46aecb1fa
+13405	14687	7998224042011038	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_driver.c.obj	92226262a293d6ea
+13124	14703	7998224039192440	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/cyw43-driver/src/cyw43_ctrl.c.obj	4bb999594f38cf81
+12885	14784	7998224036807789	CMakeFiles/omron_meter.dir/D_/pico-sdk/src/rp2_common/pico_cyw43_driver/cyw43_bus_pio_spi.c.obj	f756463c15bb0af0
+12970	14881	7998224037648489	CMakeFiles/omron_meter.dir/D_/pico-sdk/lib/cyw43-driver/src/cyw43_ll.c.obj	65a499cbeab8a208
+14881	15737	7998224065261464	omron_meter.elf	c6095a66974a5bcf
+14881	15737	7998224065261464	omron_meter.dis	c6095a66974a5bcf
+14881	15737	7998224065261464	omron_meter.hex	c6095a66974a5bcf
+14881	15737	7998224065261464	omron_meter.bin	c6095a66974a5bcf
+14881	15737	7998224065261464	omron_meter.uf2	c6095a66974a5bcf
+14881	15737	7998224065261464	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.dis	c6095a66974a5bcf
+14881	15737	7998224065261464	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.hex	c6095a66974a5bcf
+14881	15737	7998224065261464	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.bin	c6095a66974a5bcf
+14881	15737	7998224065261464	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.uf2	c6095a66974a5bcf
+53	490	7998234984680682	CMakeFiles/omron_meter.dir/src/config/config.cpp.obj	2d19a1f9bfa64cb1
+491	1313	7998234997216913	omron_meter.elf	c6095a66974a5bcf
+491	1313	7998234997216913	omron_meter.dis	c6095a66974a5bcf
+491	1313	7998234997216913	omron_meter.hex	c6095a66974a5bcf
+491	1313	7998234997216913	omron_meter.bin	c6095a66974a5bcf
+491	1313	7998234997216913	omron_meter.uf2	c6095a66974a5bcf
+491	1313	7998234997216913	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.dis	c6095a66974a5bcf
+491	1313	7998234997216913	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.hex	c6095a66974a5bcf
+491	1313	7998234997216913	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.bin	c6095a66974a5bcf
+491	1313	7998234997216913	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.uf2	c6095a66974a5bcf
+39	461	7998237360473723	CMakeFiles/omron_meter.dir/src/config/config.cpp.obj	2d19a1f9bfa64cb1
+462	1078	7998237370810955	omron_meter.elf	c6095a66974a5bcf
+462	1078	7998237370810955	omron_meter.dis	c6095a66974a5bcf
+462	1078	7998237370810955	omron_meter.hex	c6095a66974a5bcf
+462	1078	7998237370810955	omron_meter.bin	c6095a66974a5bcf
+462	1078	7998237370810955	omron_meter.uf2	c6095a66974a5bcf
+462	1078	7998237370810955	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.dis	c6095a66974a5bcf
+462	1078	7998237370810955	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.hex	c6095a66974a5bcf
+462	1078	7998237370810955	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.bin	c6095a66974a5bcf
+462	1078	7998237370810955	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.uf2	c6095a66974a5bcf
+122	1102	7998362992494875	CMakeFiles/omron_meter.dir/src/network/socket_client.cpp.obj	d6e3c500b0b3519
+1104	1980	7998363010974658	omron_meter.elf	c6095a66974a5bcf
+1104	1980	7998363010974658	omron_meter.dis	c6095a66974a5bcf
+1104	1980	7998363010974658	omron_meter.hex	c6095a66974a5bcf
+1104	1980	7998363010974658	omron_meter.bin	c6095a66974a5bcf
+1104	1980	7998363010974658	omron_meter.uf2	c6095a66974a5bcf
+1104	1980	7998363010974658	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.dis	c6095a66974a5bcf
+1104	1980	7998363010974658	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.hex	c6095a66974a5bcf
+1104	1980	7998363010974658	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.bin	c6095a66974a5bcf
+1104	1980	7998363010974658	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.uf2	c6095a66974a5bcf
+43	822	7998374401951891	CMakeFiles/omron_meter.dir/src/hmi/hmi.cpp.obj	b6c4e12f1dc9078d
+70	980	7998374402201899	CMakeFiles/omron_meter.dir/src/network/socket_client.cpp.obj	d6e3c500b0b3519
+985	1688	7998374418329560	omron_meter.elf	c6095a66974a5bcf
+985	1688	7998374418329560	omron_meter.dis	c6095a66974a5bcf
+985	1688	7998374418329560	omron_meter.hex	c6095a66974a5bcf
+985	1688	7998374418329560	omron_meter.bin	c6095a66974a5bcf
+985	1688	7998374418329560	omron_meter.uf2	c6095a66974a5bcf
+985	1688	7998374418329560	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.dis	c6095a66974a5bcf
+985	1688	7998374418329560	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.hex	c6095a66974a5bcf
+985	1688	7998374418329560	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.bin	c6095a66974a5bcf
+985	1688	7998374418329560	D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/omron_meter.uf2	c6095a66974a5bcf

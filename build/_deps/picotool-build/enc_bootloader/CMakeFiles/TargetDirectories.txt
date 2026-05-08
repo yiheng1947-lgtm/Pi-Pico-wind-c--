@@ -1,0 +1,2 @@
+D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/CMakeFiles/edit_cache.dir
+D:/001_AI Code workshop/001_Three mode handheld measuring instrument/01_Programme/Pi Pico_omron_c++/build/_deps/picotool-build/enc_bootloader/CMakeFiles/rebuild_cache.dir
