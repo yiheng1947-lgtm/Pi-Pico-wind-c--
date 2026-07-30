@@ -4,14 +4,14 @@ set(PICO_BOARD pico_w CACHE STRING "Board type")
 
 include(pico_sdk_import.cmake)
 
-project(omron_meter C CXX ASM)
+project(wind_meter C CXX ASM)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_CXX_STANDARD 17)
 
 pico_sdk_init()
 
-add_executable(omron_meter
+add_executable(wind_meter
     src/main.cpp
     src/sys/sys_data.cpp
     src/config/config.cpp
@@ -25,7 +25,7 @@ add_executable(omron_meter
     src/network/socket_client.cpp
 )
 
-target_include_directories(omron_meter PRIVATE
+target_include_directories(wind_meter PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
     ${CMAKE_CURRENT_SOURCE_DIR}/src/sys
     ${CMAKE_CURRENT_SOURCE_DIR}/src/config
@@ -38,7 +38,7 @@ target_include_directories(omron_meter PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src/network
 )
 
-target_link_libraries(omron_meter
+target_link_libraries(wind_meter
     pico_stdlib
     hardware_spi
     hardware_adc
@@ -47,7 +47,7 @@ target_link_libraries(omron_meter
     pico_cyw43_arch_lwip_threadsafe_background
 )
 
-pico_enable_stdio_usb(omron_meter 1)
-pico_enable_stdio_uart(omron_meter 0)
+pico_enable_stdio_usb(wind_meter 1)
+pico_enable_stdio_uart(wind_meter 0)
 
-pico_add_extra_outputs(omron_meter)
+pico_add_extra_outputs(wind_meter)

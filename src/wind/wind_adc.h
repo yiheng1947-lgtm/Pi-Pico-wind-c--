@@ -1,14 +1,14 @@
 // wind_adc.h
-// 对应 Python: wind_adc.py
-// 职责: 风速 ADC 测量（Mode 3 当前激活方式）
-//   GPIO28（ADC Channel 2）读取模拟风速传感器，30 点均值
-//   换算公式: v = 30.0 × (raw - 13475) / (65535 - 13475)，<0.02 归零
+// 职责: 风速脉冲计数测量（Mode 3）
+//   GPIO28 上升沿计数，采样窗口 500ms，结果写入 g_sys.adc.wind
 
 #pragma once
 
-#define WIND_ADC_CH         2       // GPIO28 = ADC Channel 2
-#define WIND_ADC_GPIO       28
-#define WIND_COL_DUTY       30      // 均值点数
+#define WIND_PULSE_GPIO   22        // GP22 = AIN（原理图确认）        // GPIO28 脉冲输入
+#define WIND_SAMPLE_MS    500       // 采样窗口 500ms
+#define WIND_PPR          1         // 每转脉冲数（暂定1，待实测校准）
+#define WIND_ROTOR_D      20.0f     // 风轮等效直径 cm（暂定，待校准）
+#define WIND_COL_DUTY     30        // 移动平均点数
 
-// 读取一次风速 ADC，更新 30 点均值缓冲，结果写入 g_sys.adc.wind
+void wind_adc_init();
 void wind_adc_read();

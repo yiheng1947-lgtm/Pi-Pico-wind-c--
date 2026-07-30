@@ -11,7 +11,7 @@
 
 // Flash 末尾扇区（Pico W Flash = 2MB，最后一扇区 offset = 2MB - 4KB）
 #define FLASH_TARGET_OFFSET (2 * 1024 * 1024 - FLASH_SECTOR_SIZE)
-#define CONFIG_MAGIC        0xA55A0009U 
+#define CONFIG_MAGIC        0xA55A000AU
 
 static AppConfig s_cfg;
 
@@ -32,10 +32,10 @@ void config_init() {
     if (!config_load(&s_cfg)) {
         // Flash 未初始化，使用默认值
         s_cfg.magic = CONFIG_MAGIC;
-        s_cfg.mode  = 2;
+        s_cfg.mode  = 3;
         s_cfg.a     = 1.0f;
         s_cfg.b     = 0.0f;
-        s_cfg.d     = 6.40f;
+        s_cfg.d     = 6.35f;
         s_cfg.wifi_count = 4;
 
         // [0] wifi241 - 现场内网，静态IP
@@ -65,7 +65,7 @@ void config_init() {
         s_cfg.wifi_profiles[3].use_static = false;
     }
     // 将配置同步到 g_sys
-    g_sys.mode        = 2;  // 固定线速模式，不从Flash读取
+    g_sys.mode        = 3;  // 固定风速模式，不从Flash读取
     g_sys.temp_ab.a   = s_cfg.a;
     g_sys.temp_ab.b   = s_cfg.b;
     g_sys.omron_d     = s_cfg.d;

@@ -12,7 +12,7 @@
 #define OMRON_SENSOR_PIN    22      // GPIO22，上升沿中断
 #define OMRON_PPR           100     // 每转脉冲数
 #define OMRON_CALC_INTERVAL 0.08f   // 计算间隔（秒），对应 Python CALCULATION_INTERVAL
-#define OMRON_COL_DUTY      10      // 均值点数（对应 Python init_col_duty=10）
+#define OMRON_COL_DUTY      30      // 均值点数（对应 Python init_col_duty=10）
 
 // 初始化 GPIO22 中断（对应 omron.omron_init()）
 void omron_init();

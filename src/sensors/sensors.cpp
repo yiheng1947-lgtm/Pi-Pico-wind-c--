@@ -12,7 +12,7 @@
 void sensors_init() {
     adc_temp_init();
     omron_init();
-    // wind_adc 使用 ADC GPIO28，已在 adc_temp_init 中初始化
+    wind_adc_init();
 }
 
 void sensors_read(int mode) {

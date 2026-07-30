@@ -37,7 +37,7 @@ void sys_data_init() {
     g_sys.server_profiles[1].port = 8765;
     g_sys.server_profiles[1].timeout_ms = 8000;
 
-    g_sys.mode  = 2;
+    g_sys.mode  = 3;
     g_sys.luwei = 1;
     g_sys.luwei_rack = 1;
     g_sys.luwei_slot = 1;
